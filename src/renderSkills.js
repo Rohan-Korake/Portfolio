@@ -71,7 +71,7 @@ export function renderSkills() {
     {
       name: "Vercel",
       imgType: "icon",
-      iconClass: " fa-solid fa-caret-up",
+      iconClass: "fa-solid fa-caret-up",
     },
     {
       name: "Requestly",

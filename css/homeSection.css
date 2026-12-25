@@ -213,3 +213,35 @@ a {
     color: var(--text-primary);
   }
 }
+
+#socialLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+#socialLinks a {
+  display: inline-flex;
+  text-decoration: none;
+  color: inherit;
+}
+
+#socialLinks .socail-link-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+}
+
+@media (max-width: 600px) {
+  #socialLinks {
+    gap: 10px;
+  }
+
+  #socialLinks .socail-link-item {
+    width: 38px;
+    height: 38px;
+  }
+}

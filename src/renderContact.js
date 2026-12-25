@@ -6,7 +6,7 @@ export function renderContact() {
     },
     { icon: "fa-solid fa-envelope", text: "rohannkorake@gmail.com" },
     { icon: "fa-solid fa-phone", text: "+91 9834208689" },
-    { icon: "fa-solid fa-location-dot", text: "Sangli, Maharashtra, India" },
+    { icon: "fa-solid fa-location-dot", text: "Pune, Maharashtra, India" },
   ];
   const contactDetails = document.getElementById("contactDetails");
 

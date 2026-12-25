@@ -4,6 +4,7 @@ import { renderProject } from "./renderProject.js";
 import { renderSkills } from "./renderSkills.js";
 import { toggleTheme } from "./theme.js";
 import { initTypeWritter } from "./typeWritter.js";
+import { renderSocialLinks } from "./renderSocialLinks.js";
 
 document.addEventListener("DOMContentLoaded", async () => {
   const app = document.getElementById("app");
@@ -15,6 +16,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   renderSkills();
   renderProject();
   renderContact();
+  renderSocialLinks();
 });
 
 async function handleLoadingScreen() {
